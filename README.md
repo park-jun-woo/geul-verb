@@ -77,7 +77,7 @@ Verb Edge는 사건/행위를 표현하는 핵심 Edge 타입이다. Tiny/Short/
 
 ## 최종 산출물
 
-`json/verb_bits.json` — 13,767개 동사 각각의 16비트 코드 매핑.
+`artifacts/verb_bits.json` — 13,767개 동사 각각의 16비트 코드 매핑.
 
 ```json
 {
@@ -93,19 +93,20 @@ Verb Edge는 사건/행위를 표현하는 핵심 Edge 타입이다. Tiny/Short/
 
 ```
 geul-verb/
-├── scripts/                 # Python 스크립트 + SQL 스키마
-├── json/                    # 핵심 산출물
+├── artifacts/               # 산출물
 │   ├── verb_bits.json       # ★ 최종: 13,767 동사 비트 코드
-│   ├── verb559.json         # 559 루트 동사
-│   ├── flat-verbs.json      # 플랫 동사 목록
-│   └── primitive-map.json   # Sub-primitive → prefix 매핑
-├── codebook/                # Primitive별 동사 코드북 (569 README)
-├── classified/              # Primitive별 분류 결과 (10개 JSON)
-├── top/                     # Primitive별 상위 동사
-├── verbtop559/              # 559 루트 동사 상세
-├── verbtrees/               # 559개 동사 트리 (개별 JSON)
-├── factorize/               # LLM 기반 동사 의미소 분해
-└── docs/                    # 문서
+│   ├── scripts/             # Python 스크립트 + SQL 스키마
+│   ├── json/                # 중간 산출물 JSON
+│   ├── codebook/            # Primitive별 동사 코드북 (569 README)
+│   ├── classified/          # Primitive별 분류 결과 (10개 JSON)
+│   ├── top/                 # Primitive별 상위 동사
+│   ├── verbtop559/          # 559 루트 동사 상세
+│   ├── verbtrees/           # 559개 동사 트리 (개별 JSON)
+│   └── factorize/           # LLM 기반 동사 의미소 분해
+├── files/
+│   ├── docs/                # 문서
+│   └── history/             # 작업 히스토리
+└── specs/                   # 명세
 ```
 
 ## 기술 스택
