@@ -1,0 +1,71 @@
+geul-org/wordnet-verb
+NOTICE — third-party material
+=============================
+
+This repository includes material derived from WordNet 3.0, a lexical
+database of English created at Princeton University, obtained through the
+NLTK data package `corpora/wordnet` (WordNet 3.0). It is redistributed and
+modified under the WordNet 3.0 License reproduced in full below. Princeton
+University has not endorsed and is not affiliated with this project.
+
+Material derived from WordNet 3.0
+---------------------------------
+WordNet-derived content means: synset names (e.g. `change.v.01`), lemma
+names, definitions (glosses), the hypernym/hyponym hierarchy, and verb
+frames. It is found in:
+
+  artifacts/verb_bits.json            fields `id`, `definition`, `root`
+                                      (the fields `verb_code` and
+                                      `sub_primitive` are ours, CC0)
+  artifacts/verbtrees/                559 hypernym trees with glosses
+  artifacts/codebook/                 569 code book pages listing synsets
+  artifacts/top/                      root synsets with glosses per Primitive
+  artifacts/classified/               synsets grouped by Primitive
+  artifacts/json/verb559.json         root synsets with glosses
+  artifacts/json/flat-verbs.json      verb synsets with glosses
+  artifacts/verbtop559/sidx559.json
+  artifacts/verbtop559/verbclassified559.json
+  artifacts/factorize/                inputs and outputs of the semantic
+                                      decomposition run (synset names,
+                                      glosses, verb frames)
+
+Modifications made by the GEUL project: selection of verb synsets, grouping
+into 10 Primitives / 68 Sub-primitives / 559 roots, depth-first ordering and
+assignment of 16-bit codes, conversion to JSON and Markdown. These
+modifications are ours and dedicated to the public domain under CC0 1.0 (see
+LICENSE); the WordNet material they contain remains under the license below.
+
+WordNet 3.0 License (verbatim)
+------------------------------
+
+WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by  
+Princeton University under the following license.  By obtaining, using  
+and/or copying this software and database, you agree that you have  
+read, understood, and will comply with these terms and conditions.:  
+  
+Permission to use, copy, modify and distribute this software and  
+database and its documentation for any purpose and without fee or  
+royalty is hereby granted, provided that you agree to comply with  
+the following copyright notice and statements, including the disclaimer,  
+and that the same appear on ALL copies of the software, database and  
+documentation, including modifications that you make for internal  
+use or for distribution.  
+  
+WordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.  
+  
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+OTHER RIGHTS.  
+  
+The name of Princeton University or Princeton may not be used in  
+advertising or publicity pertaining to distribution of the software  
+and/or database.  Title to copyright in this software, database and  
+any associated documentation shall at all times remain with  
+Princeton University and LICENSEE agrees to preserve same.  
