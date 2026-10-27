@@ -48,7 +48,7 @@
 
 ## GEUL v1과의 관계
 
-예전 설계의 Verb Edge 패킷(Tiny·Short·Full, prefix 비트, 참여자·한정자 패턴)은 없어졌다. 이 코드북은 이제 패킷 형식과 상관없는 동사 코드 표다.
+이 코드북은 패킷 형식과 상관없는 동사 코드 표다. 동사 서술의 참여자·한정자 패턴은 차후 설계한다.
 
 GEUL v1의 레코드는 TAG WORD `000K KLLL LCCC CCCC`로 시작한다. `KK`는 Kind(Reference·Value·Edge·Meta), `LLLL`은 전체 WORD 수 − 1, `CCCCCCC`는 Codec이다([레코드와 TAG WORD](https://geul.org/ko/grammar/record/)).
 
@@ -81,7 +81,7 @@ wordnet-verb/
 │   ├── verbtrees/           # Root 559개의 동사 트리 (개별 JSON)
 │   ├── classified/          # Primitive별 분류 결과 (10개 JSON)
 │   ├── top/                 # Primitive별 상위 동사
-│   ├── verbtop559/          # Root 559개 분류. primitive-map.json·sidx559.json은 옛 패킷·SIDX 설계의 비트맵
+│   ├── verbtop559/          # Root 559개 분류와 비트맵(primitive-map.json, sidx559.json)
 │   ├── factorize/           # LLM 기반 동사 의미소 분해
 │   └── scripts/             # Python 스크립트와 SQL 스키마
 └── files/
@@ -89,7 +89,7 @@ wordnet-verb/
     └── history/             # 작업 기록
 ```
 
-`files/`와 `verbtop559/`에는 옛 설계 기록이 남아 있다. GEUL 인코딩의 기준은 GEUL v1 명세다.
+GEUL 인코딩의 기준은 GEUL v1 명세다.
 
 ## 기술 스택
 
