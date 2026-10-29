@@ -94,6 +94,6 @@ To rerun the scripts:
 This repository holds material under two licenses:
 
 - **WordNet 3.0 License** (Princeton University) — everything derived from WordNet 3.0: synset names, lemmas, glosses, the hypernym hierarchy and verb frames. This is the case for `id`, `definition` and `root` in `artifacts/verb_bits.json` and for the files listed in [NOTICE](NOTICE). The full license text, copyright notice and disclaimer are in [NOTICE](NOTICE) and must accompany every copy of that material. CC0 does not apply to it. WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. Princeton University has not endorsed and is not affiliated with this project.
-- **CC0 1.0** — the GEUL project's own work: the 16-bit codes and their assignment order, the 10 Primitives and 68 Sub-primitives, the selection and grouping of the 559 roots, and the scripts and documents. See [LICENSE](LICENSE).
+- **CC0 1.0** — the GEUL project's own work: the 16-bit codes and their assignment order, the 10 Primitives and 68 Sub-primitives, the selection and grouping of the 559 roots, and the scripts and documents. [LICENSE](LICENSE) holds the CC0 legal text only, so GitHub labels the repository CC0-1.0; that label covers only this part, and the split between the two licenses is set out in [NOTICE](NOTICE).
 
 Where a file mixes both, CC0 covers only our part and the whole file must carry the WordNet notice.
