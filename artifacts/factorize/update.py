@@ -11,10 +11,11 @@ from collections import OrderedDict
 
 # PostgreSQL 연결 설정
 DB_CONFIG = {
-    'host': 'localhost',
-    'database': 'geuldev',
-    'user': 'postgres',
-    'password': 'test1224!'
+    'host': os.environ.get('PGHOST', 'localhost'),
+    'port': os.environ.get('PGPORT', '5432'),
+    'database': os.environ.get('PGDATABASE', 'geuldev'),
+    'user': os.environ.get('PGUSER', 'postgres'),
+    # 비밀번호는 libpq 표준(~/.pgpass, PG* 환경변수)으로 읽는다
 }
 
 FACTORIZED_DIR = 'geulso/factorize/factorized/'

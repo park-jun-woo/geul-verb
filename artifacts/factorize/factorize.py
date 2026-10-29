@@ -15,10 +15,11 @@ import copy # deepcopy를 위해 추가
 
 # 기본 설정값
 DB_CONFIG = {
-    'host': 'localhost',
-    'database': 'geuldev',
-    'user': 'postgres',
-    'password': 'test1224!'
+    'host': os.environ.get('PGHOST', 'localhost'),
+    'port': os.environ.get('PGPORT', '5432'),
+    'database': os.environ.get('PGDATABASE', 'geuldev'),
+    'user': os.environ.get('PGUSER', 'postgres'),
+    # 비밀번호는 libpq 표준(~/.pgpass, PG* 환경변수)으로 읽는다
 }
 
 PROMPT_TEMPLATE_PATH = 'geulso/factorize/factorize_prompt.json'
