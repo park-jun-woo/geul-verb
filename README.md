@@ -2,7 +2,7 @@
 
 A provisional 16-bit verb codebook for [GEUL](https://geul.org/), built from the 13,767 verb synsets of WordNet 3.0. Every verb gets one 16-bit code, and verbs close in meaning get close codes.
 
-> **This is not a CC0 GEUL output.** The codebook contains material derived from WordNet 3.0 (synset names, lemmas, glosses, the hypernym hierarchy, verb frames), which is licensed under the WordNet 3.0 License, not CC0. Only the GEUL project's own additions (the codes, their order and the classification) are CC0. See [License](#license) and [NOTICE](NOTICE).
+> **This is not a CC0 GEUL output.** The codebook contains material derived from WordNet 3.0 (synset names, lemmas, glosses, the hypernym hierarchy, verb frames), which is licensed under the WordNet 3.0 License, not CC0. Only the GEUL project's own additions (the codes, their order and the classification) are CC0, and the code is MIT. See [License](#license) and [NOTICE](NOTICE).
 >
 > It is a provisional edition. It is meant to be replaced by a codebook that does not use WordNet.
 
@@ -91,9 +91,10 @@ To rerun the scripts:
 
 ## License
 
-This repository holds material under two licenses:
+This repository holds material under three licenses:
 
 - **WordNet 3.0 License** (Princeton University) — everything derived from WordNet 3.0: synset names, lemmas, glosses, the hypernym hierarchy and verb frames. This is the case for `id`, `definition` and `root` in `artifacts/verb_bits.json` and for the files listed in [NOTICE](NOTICE). The full license text, copyright notice and disclaimer are in [NOTICE](NOTICE) and must accompany every copy of that material. CC0 does not apply to it. WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. Princeton University has not endorsed and is not affiliated with this project.
-- **CC0 1.0** — the GEUL project's own work: the 16-bit codes and their assignment order, the 10 Primitives and 68 Sub-primitives, the selection and grouping of the 559 roots, and the scripts and documents. [LICENSE](LICENSE) holds the CC0 legal text only, so GitHub labels the repository CC0-1.0; that label covers only this part, and the split between the two licenses is set out in [NOTICE](NOTICE).
+- **CC0 1.0** — the GEUL project's own work: the 16-bit codes and their assignment order, the 10 Primitives and 68 Sub-primitives, the selection and grouping of the 559 roots, and the documents. The split between the licenses is set out in [NOTICE](NOTICE).
+- **MIT License** — the code (scripts). [LICENSE](LICENSE) holds the MIT text, so GitHub labels the repository MIT; that label covers only the code.
 
-Where a file mixes both, CC0 covers only our part and the whole file must carry the WordNet notice.
+Where a file mixes WordNet and our data, CC0 covers only our part and the whole file must carry the WordNet notice.
